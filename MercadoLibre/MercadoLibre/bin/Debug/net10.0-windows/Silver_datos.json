@@ -1,0 +1,23 @@
+{
+  "Alias": "Silver",
+  "NumeroTarjeta": "3397 6078 1777 7185",
+  "Saldo": 200,
+  "Movimientos": [
+    {
+      "Tipo": "Dep\u00F3sito",
+      "Metodo": "Deposito por 7Eleven",
+      "Monto": 100,
+      "Comision": 0,
+      "SaldoFinal": 100,
+      "Fecha": "2026-03-19T19:28:06.1680953-06:00"
+    },
+    {
+      "Tipo": "Dep\u00F3sito",
+      "Metodo": "Deposito por 7Eleven",
+      "Monto": 100,
+      "Comision": 0,
+      "SaldoFinal": 200,
+      "Fecha": "2026-03-20T03:39:01.9343458-06:00"
+    }
+  ]
+}
